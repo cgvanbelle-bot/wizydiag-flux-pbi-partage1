@@ -1,0 +1,14 @@
+{
+  "capture": "2036_capture_description.png",
+  "prefixe": "2036",
+  "bouton": {"x0": 1112, "y0": 140, "x1": 1293, "y1": 170, "libelle": "Supprimer le plan", "couleur": "#D32F2F", "icone": "corbeille"},
+  "etats": [
+    {"nom": "1_bouton_actif", "titre": "1. Bouton « Supprimer le plan » (RG-1)", "sous_titre": "À gauche de « Ouvrir le plan », en haut à droite de l'onglet Description", "bouton": "actif", "encadre": true},
+    {"nom": "2_bouton_grise_infobulle", "titre": "2. Bouton grisé + infobulle (RG-4, cas 1 et 2)", "sous_titre": "Libellés proposés, à valider (Simon) — un seul motif affiché selon le cas", "bouton": "grise", "encadre": true,
+     "infobulle": ["Suppression impossible", "Ce plan a été utilisé dans une intervention précédente.", "— ou —", "Des données de prestation (amiante, plomb, mesurage, bois", "en mode plan…) sont positionnées sur ce plan."]},
+    {"nom": "3_alerte_rouge", "titre": "3. Alerte rouge de confirmation (RG-5, cas 3-4-5)", "sous_titre": "Seules des prestations sans plan (gaz, élec, bois en mode liste) ont des données liées au plan", "bouton": "actif",
+     "modale": {"type": "danger", "titre": "Supprimer le plan du bien ?", "lignes": ["Des anomalies sont localisées sur ce plan :", "  • Gaz : 3 anomalies   • Électricité : 5 anomalies", "Leur localisation sera effacée. Les anomalies sont conservées", "et devront être relocalisées sur le nouveau plan.", "Cette action est irréversible."], "ok": "Supprimer le plan"}},
+    {"nom": "4_confirmation_simple", "titre": "4. Confirmation simple (RG-6, cas 6)", "sous_titre": "Plan sans aucune donnée saisie", "bouton": "actif",
+     "modale": {"type": "simple", "titre": "Supprimer le plan ?", "lignes": ["Aucune donnée n'est rattachée à ce plan.", "Voulez-vous le supprimer ?"], "ok": "Supprimer"}}
+  ]
+}
